@@ -72,7 +72,7 @@ the BUFFER that was checked respectively."
   "A linter for Eask-file."
   :command ("eask" "analyze" "--json"
             (eval flycheck-eask-args)
-            source)
+            source-inplace)
   :error-parser flycheck-eask-parse-lint
   :modes (eask-mode))
 
